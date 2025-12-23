@@ -11,7 +11,7 @@ customer_name = input("Enter customer name: ")
 order_total = float(input("Enter total order value: "))
 
 # 4. Product categories searched (list)
-searched_categories = input("Enter searched categories (space-separated): ").split( )
+searched_categories = input("Enter searched categories (space-separated): ").split()
 
 # 5. Delivery address details (tuple)
 delivery_address = tuple(input("Enter address (City, State, Country): ").split(','))
